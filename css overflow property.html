@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css overflow property</title>
+    <style>
+        .box{
+            width: 40vw;
+            height: 10vh;
+            border: 2px solid black;
+            overflow: auto;
+            white-space: nowrap;
+            overflow-x: scroll;
+            overflow-y: hidden;
+            text-overflow: ellipsis;
+        }
+        .box1{
+            width: 4vw;
+            height: 10vh;
+            border: 2px solid black;
+            overflow: auto;
+            /* white-space: inherit; */
+            overflow-x: hidden;
+            overflow-y: scroll;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+    <h1>css overflow Property</h1>
+    <div class="box">
+        i am a good boy
+         my name is sanskar sanjay sarak
+         i have completed my bachelor degree VBDBA collage ambadave 
+         i am a good boy
+         my name is sanskar sanjay sarak
+         i have completed my bachelor degree VBDBA collage ambadave i am a good boy
+         my name is sanskar sanjay sarak
+         i have completed my bachelor degree VBDBA collage ambadave 
+    </div>
+    <br><br>
+    <div class="box1">
+        i am a good boy
+         my name is sanskar sanjay sarak
+         i have completed my bachelor degree VBDBA collage ambadave 
+         i am a good boy
+         my name is sanskar sanjay sarak
+         i have completed my bachelor degree VBDBA collage ambadave i am a good boy
+         my name is sanskar sanjay sarak
+         i have completed my bachelor degree VBDBA collage ambadave 
+    </div>
+</body>
+</html>
